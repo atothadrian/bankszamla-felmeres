@@ -94,10 +94,10 @@ html{scroll-behavior:smooth}body{background:radial-gradient(ellipse at 82% 0%,#1
  <h4>Kitől kérsz visszahívást?</h4>
  <p class="advisor-selection-intro">Válaszd ki a tanácsadót. A megadott elérhetőségeket kizárólag a kiválasztott személy kapja meg.</p>
  <div class="advisor-grid">
-  <button type="button" class="advisor-card" data-advisor="adrian" aria-pressed="false">
+  <button type="button" class="advisor-card advisor-card-pending" disabled aria-disabled="true">
    <img src="assets/advisors/toth-adrian-simon.jpg" alt="Tóth Adrián Simon portréja" loading="lazy">
    <span class="advisor-card-name">Tóth Adrián Simon</span>
-   <span class="advisor-card-action">Őt választom</span>
+   <span class="advisor-card-action">E-mailes útvonal beállítás alatt</span>
   </button>
   <button type="button" class="advisor-card" data-advisor="heidi" aria-pressed="false">
    <img src="assets/advisors/levai-heidi-lola.jpg" alt="Lévai Heidi Lola portréja" loading="lazy">
@@ -162,7 +162,6 @@ const profile=[
 const grid=document.querySelector('#profileGrid');grid.replaceChildren();profile.forEach(([title,value])=>{const card=document.createElement('article');card.className='profile-card';const heading=document.createElement('strong');heading.textContent=title;const detail=document.createElement('p');detail.textContent=value;card.append(heading,detail);grid.append(card)});
 const panel=document.querySelector('#completionPanel');panel.hidden=false;panel.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});document.querySelector('#completionText').focus()}function moveStep(delta){document.querySelector('#completionPanel').hidden=true;const steps=flowQuestions();currentStep=Math.max(0,Math.min(steps.length-1,currentStep+delta));update();steps[currentStep]?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'})}document.querySelector('#prevStep').onclick=()=>moveStep(-1);document.querySelector('#nextStep').onclick=()=>{if(currentStep>=flowQuestions().length-1)showCompletion();else moveStep(1)};document.querySelector('#reviewAnswers').onclick=()=>{document.querySelector('#completionPanel').hidden=true;flowQuestions()[currentStep]?.scrollIntoView({behavior:'smooth',block:'center'})};
 const advisorDirectory={
- adrian:{name:'Tóth Adrián Simon',key:'ee4dfdc1-83ec-4844-a594-ccfff9ff6810'},
  heidi:{name:'Lévai Heidi Lola',key:'3a128d55-97f3-484f-9b7a-97655161b9c4'}
 };
 const advisorSelection=document.querySelector('#advisorSelection');
