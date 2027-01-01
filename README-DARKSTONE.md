@@ -8,7 +8,7 @@
 - `adatkezeles.html`: kitöltendő adatkezelési tájékoztató munkaváltozat.
 
 ## Fontos élesítés előtti feltételek
-1. Az adatkezelő jogi neve, címe, jogalap, megőrzési idő, címzettek/adatfeldolgozók, adattovábbítások és érintetti jogok pontosítása.
+1. Az adatkezelő neve rögzítve: Tóth Adrián Simon egyéni vállalkozó. A hivatalos székhely/levelezési cím, a megőrzési idő és az adatfeldolgozói feltételek még kitöltendők/ellenőrzendők.
 2. A FormSubmit adatfeldolgozói feltételeinek, adattovábbításának és adatmegőrzésének ellenőrzése.
 3. A visszahívási űrlap tényleges kézbesítésének tesztelése, valamint a FormSubmit aktiválásának ellenőrzése.
 4. A tanácsadói státusz és az OVB-/márkakapcsolat pontos, jóváhagyott feltüntetése.
