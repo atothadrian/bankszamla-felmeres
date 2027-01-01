@@ -1,0 +1,29 @@
+name: FormSubmit smoke test
+
+on:
+  push:
+    branches:
+      - feature/darkstone-acquisition
+    paths:
+      - ".github/workflows/formsubmit-smoke-test.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  send-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send clearly labelled synthetic test submission
+        env:
+          FORMSUBMIT_URL: https://formsubmit.co/ajax/tothsimonovb@gmail.com
+        run: |
+          set -euo pipefail
+          payload='{"callbackName":"TESZT – technikai ellenőrzés","callbackPhone":"+36 30 000 0000","callbackTown":"TESZT – nem valós adat","callbackRequestAcknowledgement":"TESZT – a próbaküldést az oldal üzemeltetője engedélyezte","_subject":"TESZT – TAS bankszámla-felmérő technikai próba","_honey":""}'
+          response="$(curl --silent --show-error --fail-with-body --max-time 30 \
+            -H "Content-Type: application/json" \
+            -H "Accept: application/json" \
+            --data "$payload" \
+            "$FORMSUBMIT_URL")"
+          echo "FormSubmit response: $response"
+          echo "$response" | jq -e '(.success == true) or (.success == "true")' >/dev/null
