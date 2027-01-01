@@ -4,13 +4,13 @@
 `feature/darkstone-acquisition`
 
 ## Tartalom
-- `index.html`: DarkStone fekete-arany megjelenés, erősebb ügyfélszerző nyitóoldal, személyes költségprofil-kártyák, 13 kérdéses felmérés, visszahívási checkbox, spamvédelmi honeypot és javított MagNet hivatkozás.
+- `index.html`: DarkStone fekete-arany megjelenés, erősebb ügyfélszerző nyitóoldal, személyes költségprofil-kártyák, 13 kérdéses felmérés, visszahívási checkbox, Web3Forms-kapcsolat és botcheck spamvédelem és javított MagNet hivatkozás.
 - `adatkezeles.html`: kitöltendő adatkezelési tájékoztató munkaváltozat.
 
 ## Fontos élesítés előtti feltételek
 1. Az adatkezelő neve rögzítve: Tóth Adrián Simon egyéni vállalkozó. A hivatalos székhely/levelezési cím, a megőrzési idő és az adatfeldolgozói feltételek még kitöltendők/ellenőrzendők.
-2. A FormSubmit adatfeldolgozói feltételeinek, adattovábbításának és adatmegőrzésének ellenőrzése.
-3. A visszahívási űrlap tényleges kézbesítésének tesztelése, valamint a FormSubmit aktiválásának ellenőrzése.
+2. A Web3Forms DPA-jának, adatfeldolgozói feltételeinek, EGT-n kívüli adattovábbítási garanciáinak és tényleges adatmegőrzési beállításának ellenőrzése; az SCC-kiegészítések szükség szerinti kitöltése.
+3. A Web3Forms visszahívási űrlap tényleges kézbesítésének tesztelése, a sikeres API-válasz és az e-mail megérkezésének külön ellenőrzése.
 4. A tanácsadói státusz és az OVB-/márkakapcsolat pontos, jóváhagyott feltüntetése.
 5. A banki útmutatók, képek és deep linkek naprakész ellenőrzése.
 6. Mobil-, billentyűzetes és képernyőolvasós teszt.
